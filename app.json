@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Photo Intelligence",
+    "slug": "photo-intelligence",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.demo.photointelligence",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app reads photos from your library to detect and group faces entirely on your device.",
+        "NSPhotoLibraryAddUsageDescription": "This app needs photo library access to read your photos for on-device analysis."
+      }
+    },
+    "android": {
+      "package": "com.demo.photointelligence",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "react-native-fast-tflite"
+    ]
+  }
+}
